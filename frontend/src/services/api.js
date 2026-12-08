@@ -2,8 +2,7 @@ import axios from "axios";
 
 const api = axios.create({
   baseURL: "/api",
-  headers: { "Content-Type": "application/json" },
-  withCredentials: true,   // send HTTP-only cookie on every request
+    withCredentials: true,   // send HTTP-only cookie on every request
 });
 
 // ── Response interceptor: redirect to login on 401 ───────────────────────────
